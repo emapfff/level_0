@@ -1,0 +1,40 @@
+### Go ###
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binaries
+*.test
+
+# Output of go build
+*.out
+
+# Go workspace
+go.work
+go.work.sum
+
+# Dependency directories (if using vendoring)
+vendor/
+
+# Coverage files
+*.cover
+*.coverprofile
+coverage.out
+
+# IDE specific
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.swp
+*.swo
