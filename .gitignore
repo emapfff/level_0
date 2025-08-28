@@ -27,7 +27,6 @@ coverage.out
 # IDE specific
 .idea/
 *.iml
-
 # Logs
 *.log
 
